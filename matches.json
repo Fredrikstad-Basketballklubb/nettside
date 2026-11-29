@@ -1,45 +1,5 @@
 [
  {
-  "nr": "1402028",
-  "start": "2026-11-28T10:00:00",
-  "home": "Fredrikstad (D)",
-  "away": "Lommedalen 2",
-  "arena": "Lislebyhallen",
-  "team": "G14B"
- },
- {
-  "nr": "1703069",
-  "start": "2026-11-28T11:30:00",
-  "home": "Fredrikstad",
-  "away": "Asker Aliens G15 Giants",
-  "arena": "Lislebyhallen",
-  "team": "G15B"
- },
- {
-  "nr": "1902051",
-  "start": "2026-11-28T13:00:00",
-  "home": "Fredrikstad",
-  "away": "Oppsal 2012",
-  "arena": "Lislebyhallen",
-  "team": "G16A2"
- },
- {
-  "nr": "841006",
-  "start": "2026-11-28T13:00:00",
-  "home": "Lumberjacks U11",
-  "away": "Haugerud IF U11G",
-  "arena": "Østre Greverud",
-  "team": "EasyBasket"
- },
- {
-  "nr": "841005",
-  "start": "2026-11-28T14:00:00",
-  "home": "Halden basketball klubb",
-  "away": "Lumberjacks U11",
-  "arena": "Østre Greverud",
-  "team": "EasyBasket"
- },
- {
   "nr": "5801022",
   "start": "2026-11-29T11:00:00",
   "home": "Fredrikstad",
@@ -318,5 +278,45 @@
   "away": "Fredrikstad (D)",
   "arena": "Langhushallen",
   "team": "G14B"
+ },
+ {
+  "nr": "2002052",
+  "start": "2027-01-17T14:30:00",
+  "home": "Langhus Lions",
+  "away": "Fredrikstad (D)",
+  "arena": "Langhushallen",
+  "team": "G16B"
+ },
+ {
+  "nr": "81051",
+  "start": "2027-01-17T16:30:00",
+  "home": "Lørenskog Basket 1",
+  "away": "Fredrikstad",
+  "arena": "Kjennhallen",
+  "team": "Herrer 3. div"
+ },
+ {
+  "nr": "2002143",
+  "start": "2027-01-23T10:00:00",
+  "home": "Fredrikstad (D)",
+  "away": "Langhus Lions",
+  "arena": "Lislebyhallen",
+  "team": "G16B"
+ },
+ {
+  "nr": "1402110",
+  "start": "2027-01-23T11:30:00",
+  "home": "Fredrikstad (D)",
+  "away": "Persbråten G2013",
+  "arena": "Lislebyhallen",
+  "team": "G14B"
+ },
+ {
+  "nr": "1001063",
+  "start": "2027-01-23T13:30:00",
+  "home": "Kløfta White Tigers",
+  "away": "Fredrikstad",
+  "arena": "Kløftahallen",
+  "team": "Kvinner 3. div"
  }
 ]
