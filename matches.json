@@ -1,45 +1,5 @@
 [
  {
-  "nr": "5801022",
-  "start": "2026-11-29T11:00:00",
-  "home": "Fredrikstad",
-  "away": "Vålerenga Basket G13",
-  "arena": "Lislebyhallen",
-  "team": "G13"
- },
- {
-  "nr": "1402077",
-  "start": "2026-11-29T14:00:00",
-  "home": "Ås Farmers G2013",
-  "away": "Fredrikstad (D)",
-  "arena": "Åshallen 1",
-  "team": "G14B"
- },
- {
-  "nr": "2002130",
-  "start": "2026-11-29T14:30:00",
-  "home": "Fredrikstad (D)",
-  "away": "Asker Aliens GU16 B",
-  "arena": "Lislebyhallen",
-  "team": "G16B"
- },
- {
-  "nr": "81028",
-  "start": "2026-11-29T15:00:00",
-  "home": "Moss Black Panthers",
-  "away": "Fredrikstad",
-  "arena": "Hoppern Idrettshall",
-  "team": "Herrer 3. div"
- },
- {
-  "nr": "1001029",
-  "start": "2026-11-29T15:30:00",
-  "home": "Ås Basket 3K",
-  "away": "Fredrikstad",
-  "arena": "Åshallen 1",
-  "team": "Kvinner 3. div"
- },
- {
   "nr": "12162632002",
   "start": "2026-12-05T10:00:00",
   "home": "Fredrikstad",
@@ -318,5 +278,45 @@
   "away": "Fredrikstad",
   "arena": "Kløftahallen",
   "team": "Kvinner 3. div"
+ },
+ {
+  "nr": "1703096",
+  "start": "2027-01-23T14:30:00",
+  "home": "EB-85 Lyn",
+  "away": "Fredrikstad",
+  "arena": "Nadderudhallen",
+  "team": "G15B"
+ },
+ {
+  "nr": "5801055",
+  "start": "2027-01-24T13:00:00",
+  "home": "Fredrikstad",
+  "away": "Centrum Tigers Bengal",
+  "arena": "Lislebyhallen",
+  "team": "G13"
+ },
+ {
+  "nr": "5801033",
+  "start": "2027-01-24T14:00:00",
+  "home": "Fredrikstad",
+  "away": "Skjetten 1",
+  "arena": "Lislebyhallen",
+  "team": "G13"
+ },
+ {
+  "nr": "5801088",
+  "start": "2027-01-30T11:00:00",
+  "home": "Skjetten 1",
+  "away": "Fredrikstad",
+  "arena": "Lambertseter Flerbrukshall",
+  "team": "G13"
+ },
+ {
+  "nr": "1703108",
+  "start": "2027-01-30T11:30:00",
+  "home": "Fredrikstad",
+  "away": "Sandvika BBK",
+  "arena": "Lislebyhallen",
+  "team": "G15B"
  }
 ]
